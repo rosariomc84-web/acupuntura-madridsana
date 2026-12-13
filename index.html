@@ -488,7 +488,18 @@
     <script>
         // Initialize Lucide icons
         lucide.createIcons();
-
+        // Enforce 600 x 750 dimensions on the center image
+        document.addEventListener('DOMContentLoaded', () => {
+            const centroImg = document.getElementById('centro-imagen');
+            if (centroImg) {
+                centroImg.width = 600;
+                centroImg.height = 750;
+                centroImg.style.width = '600px';
+                centroImg.style.maxWidth = '100%';
+                centroImg.style.height = '750px';
+                centroImg.style.objectFit = 'cover';
+            }
+        });
         // Mobile menu toggle
         const menuBtn = document.getElementById('menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
