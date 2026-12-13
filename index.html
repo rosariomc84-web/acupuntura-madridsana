@@ -283,7 +283,7 @@
                                 alt="Elige tu centro más cercano: Carabanchel: Calle Marina Lavandeira, 5; Paseo de los Castellanos, 15, pto. 9; O Fuenlabrada: Calle Murcia, 9"
                                 width="600"
                                 height="750"
-                                class="w-[600px] max-w-full h-[750px] object-cover mx-auto block rounded-2xl"
+                                class="w-full max-w-[600px] aspect-[4/5] h-auto object-contain mx-auto block rounded-2xl"
                             />
                         </figure>
                         <div class="mt-6 pt-4 border-t border-white/10">
@@ -486,13 +486,14 @@
         // Enforce 600 x 750 dimensions on the center image
         document.addEventListener('DOMContentLoaded', () => {
             const centroImg = document.getElementById('centro-imagen');
-            if (centroImg) {
+            if (!centroImg)return;
                 centroImg.width = 600;
                 centroImg.height = 750;
-                centroImg.style.width = '600px';
-                centroImg.style.maxWidth = '100%';
-                centroImg.style.height = '750px';
-                centroImg.style.objectFit = 'cover';
+                centroImg.style.width = '100px';
+                centroImg.style.maxWidth = '600%';
+                centroImg.style.height = 'auto';
+                centroImg.style.aspectRatio = '4 / 5';
+                centroImg.style.objectFit = 'contain';
             }
         });
         // Mobile menu toggle
