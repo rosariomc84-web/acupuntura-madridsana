@@ -614,10 +614,9 @@
             bookingForm.style.pointerEvents = 'none';
             successBox.classList.remove('hidden');
 
-            document.addEventListener('DOMContentLoaded', () => {
-                lucide.createIcons();
+             lucide.createIcons();
+                successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
             });
-            successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         });
     </script>
 </body>
