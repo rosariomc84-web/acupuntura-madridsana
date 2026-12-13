@@ -328,45 +328,89 @@
 
                 <div class="space-y-4">
                     <!-- FAQ 1 -->
-                    <div class="bg-zen-900 border border-white/10 rounded-2xl overflow-hidden transition-all">
-                        <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-serif text-lg text-zen-100 hover:text-zen-jade focus:outline-none">
+                    <div class="faq-item bg-zen-900 border border-white/10 rounded-2xl overflow-hidden transition-all">
+                        <button
+                            type="button"
+                            class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-serif text-lg text-zen-100 hover:text-zen-jade focus:outline-none"
+                            aria-expanded="false"
+                            aria-controls="faq-content-1"
+                        >
                             <span>¿Duele la aplicación de las agujas de acupuntura?</span>
-                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                            <span class="faq-icon inline-flex shrink-0 transition-transform duration-300">
+                                <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                            </span>
                         </button>
-                        <div class="faq-content hidden px-6 pb-6 text-zen-100/70 font-light text-sm leading-relaxed border-t border-white/5 pt-4">
+                        <div
+                            id="faq-content-1"
+                            class="faq-content hidden px-6 pb-6 text-zen-100/70 font-light text-sm leading-relaxed border-t border-white/5 pt-4"
+                            role="region"
+                        >
                             En absoluto. Las agujas utilizadas son extremadamente finas (del grosor de un cabello humano) y su inserción es prácticamente imperceptible. En algunos puntos específicos puedes notar una ligera sensación de pesadez o calidez, signo inequívoco de que la energía está respondiendo al estímulo.
                         </div>
                     </div>
 
                     <!-- FAQ 2 -->
-                    <div class="bg-zen-900 border border-white/10 rounded-2xl overflow-hidden transition-all">
-                        <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-serif text-lg text-zen-100 hover:text-zen-jade focus:outline-none">
+                    <div class="faq-item bg-zen-900 border border-white/10 rounded-2xl overflow-hidden transition-all">
+                        <button
+                            type="button"
+                            class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-serif text-lg text-zen-100 hover:text-zen-jade focus:outline-none"
+                            aria-expanded="false"
+                            aria-controls="faq-content-2"
+                        >
                             <span>¿Cómo debo prepararme para la primera sesión de 1h 30min?</span>
-                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                            <span class="faq-icon inline-flex shrink-0 transition-transform duration-300">
+                                <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                            </span>
                         </button>
-                        <div class="faq-content hidden px-6 pb-6 text-zen-100/70 font-light text-sm leading-relaxed border-t border-white/5 pt-4">
+                        <div
+                            id="faq-content-2"
+                            class="faq-content hidden px-6 pb-6 text-zen-100/70 font-light text-sm leading-relaxed border-t border-white/5 pt-4"
+                            role="region"
+                        >
                             Te recomendamos acudir con ropa cómoda y holgada que permita acceder fácilmente a brazos y piernas. Es aconsejable no acudir con el estómago demasiado lleno ni en ayunas o habiendo consumido estupefacientes o alcohol previamente.
                         </div>
                     </div>
 
                     <!-- FAQ 3 -->
-                    <div class="bg-zen-900 border border-white/10 rounded-2xl overflow-hidden transition-all">
-                        <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-serif text-lg text-zen-100 hover:text-zen-jade focus:outline-none">
+                    <div class="faq-item bg-zen-900 border border-white/10 rounded-2xl overflow-hidden transition-all">
+                        <button
+                            type="button"
+                            class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-serif text-lg text-zen-100 hover:text-zen-jade focus:outline-none"
+                            aria-expanded="false"
+                            aria-controls="faq-content-3"
+                        >
                             <span>¿Cuántas sesiones son necesarias para notar mejoría?</span>
-                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                            <span class="faq-icon inline-flex shrink-0 transition-transform duration-300">
+                                <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                            </span>
                         </button>
-                        <div class="faq-content hidden px-6 pb-6 text-zen-100/70 font-light text-sm leading-relaxed border-t border-white/5 pt-4">
+                        <div
+                            id="faq-content-3"
+                            class="faq-content hidden px-6 pb-6 text-zen-100/70 font-light text-sm leading-relaxed border-t border-white/5 pt-4"
+                            role="region"
+                        >
                             Muchas personas experimentan una profunda relajación y alivio sintomático desde la primera sesión. Para procesos crónicos, se suele recomendar un ciclo inicial entre 4 y 6 sesiones. Al comienzo, uno por semana para asentar los resultados y espaciando los periodos según evolución.
                         </div>
                     </div>
 
                     <!-- FAQ 4 -->
-                    <div class="bg-zen-900 border border-white/10 rounded-2xl overflow-hidden transition-all">
-                        <button type="button" class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-serif text-lg text-zen-100 hover:text-zen-jade focus:outline-none">
+                    <div class="faq-item bg-zen-900 border border-white/10 rounded-2xl overflow-hidden transition-all">
+                        <button
+                            type="button"
+                            class="faq-toggle w-full px-6 py-5 text-left flex items-center justify-between font-serif text-lg text-zen-100 hover:text-zen-jade focus:outline-none"
+                            aria-expanded="false"
+                            aria-controls="faq-content-4"
+                        >
                             <span>¿Se puede combinar con tratamientos médicos convencionales?</span>
-                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                            <span class="faq-icon inline-flex shrink-0 transition-transform duration-300">
+                                <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                            </span>
                         </button>
-                        <div class="faq-content hidden px-6 pb-6 text-zen-100/70 font-light text-sm leading-relaxed border-t border-white/5 pt-4">
+                        <div
+                            id="faq-content-4"
+                            class="faq-content hidden px-6 pb-6 text-zen-100/70 font-light text-sm leading-relaxed border-t border-white/5 pt-4"
+                            role="region"
+                        >
                             Sí, absolutamente. La acupuntura es una terapia integrativa excelente que complementa y potencia la medicina alopática, ayudando a reducir efectos secundarios de fármacos y acelerando los procesos de recuperación general.
                         </div>
                     </div>
@@ -512,15 +556,35 @@
         });
 
         // Accordion for FAQs
-        const faqToggles = document.querySelectorAll('.faq-toggle');
-        faqToggles.forEach(toggle => {
-            toggle.addEventListener('click', () => {
-                const content = toggle.nextElementSibling;
-                const icon = toggle.querySelector('i');
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const toggle = item.querySelector('.faq-toggle');
+            const content = item.querySelector('.faq-content');
+            const iconWrap = item.querySelector('.faq-icon');;
 
-                // Toggle current
-                content.classList.toggle('hidden');
-                icon.style.transform = content.classList.contains('hidden') ? 'rotate(0deg)' : 'rotate(180deg)';
+            if (!toggle || !content) return;
+
+            toggle.addEventListener('click', () => {
+                const isOpen = !content.classList.contains('hidden');
+
+                // 1) Cerrar todos los demás (comportamiento acordeón)
+                faqItems.forEach(other => {
+                    if (other === item) return;
+                    const otherContent = other.querySelector('.faq-content');
+                    const otherToggle = other.querySelector('.faq-toggle');
+                    const otherIcon = other.querySelector('.faq-icon');
+
+                    if (otherContent) otherContent.classList.add('hidden');
+                        if (otherToggle) otherToggle.setAttribute('aria-expanded', 'false');
+                        if (otherIcon) otherIcon.style.transform = 'rotate(0deg)';
+                    });
+
+                    // 2) Toggle del actual
+                    content.classList.toggle('hidden');
+                    toggle.setAttribute('aria-expanded', String(!isOpen));
+                    if (iconWrap) {
+                        iconWrap.style.transform = isOpen ? 'rotate(0deg)' : 'rotate(180deg)';
+                }
             });
         });
 
@@ -550,7 +614,9 @@
             bookingForm.style.pointerEvents = 'none';
             successBox.classList.remove('hidden');
 
-            lucide.createIcons();
+            document.addEventListener('DOMContentLoaded', () => {
+                lucide.createIcons();
+            });
             successBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
         });
     </script>
